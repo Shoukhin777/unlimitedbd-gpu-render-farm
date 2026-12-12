@@ -1,0 +1,35 @@
+{
+  "workers": [
+    {
+      "id": "worker-a",
+      "vram_mb": 12000,
+      "available": true
+    },
+    {
+      "id": "worker-b",
+      "vram_mb": 8000,
+      "available": true
+    }
+  ],
+  "operations": [
+    {
+      "action": "enqueue",
+      "id": "job-a",
+      "vram_mb": 10000
+    },
+    {
+      "action": "enqueue",
+      "id": "job-b",
+      "vram_mb": 4000
+    },
+    {
+      "action": "dispatch"
+    },
+    {
+      "action": "finish",
+      "id": "job-a",
+      "worker": "worker-a",
+      "success": true
+    }
+  ]
+}

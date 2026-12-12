@@ -1,0 +1,18 @@
+# UnlimitedBD GPU Render Farm
+
+> Persist a render-job dispatch queue and allocate pending jobs to declared available GPU workers based on VRAM requirements and capacity.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: SQLite queue, worker resource declarations and operations to enqueue, reserve and finish jobs.
+
+Outputs: Persistent assignments, state transitions and completion records.
+
+Limits: Single local dispatcher; operator-supplied GPU status and completion evidence. No remote process execution, real GPU probes, automatic lease expiry or verified rendering. Worker reservations are not hardware locks. Actual Blender/production-sharing tools are separate.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-gpu-render-farm",
+  "title": "UnlimitedBD GPU Render Farm",
+  "summary": "Persist a render-job dispatch queue and allocate pending jobs to declared available GPU workers based on VRAM requirements and capacity.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json --db farm.sqlite",
+    "inputs": "SQLite queue, worker resource declarations and operations to enqueue, reserve and finish jobs.",
+    "outputs": "Persistent assignments, state transitions and completion records.",
+    "limitations": "Single local dispatcher; operator-supplied GPU status and completion evidence. No remote process execution, real GPU probes, automatic lease expiry or verified rendering. Worker reservations are not hardware locks. Actual Blender/production-sharing tools are separate."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "render-farm",
+    "gpu",
+    "blender",
+    "distributed-rendering",
+    "sqlite",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#RenderFarm",
+    "#Gpu",
+    "#Blender",
+    "#DistributedRendering",
+    "#Sqlite",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Persist a render-job dispatch queue and allocate pending jobs to declared available GPU workers based on VRAM requirements and capacity. Inputs: SQLite queue, worker resource declarations and operations to enqueue, reserve and finish jobs. Outputs: Persistent assignments, state transitions and completion records. Limits: Single local dispatcher; operator-supplied GPU status and completion evidence. No remote process execution, real GPU probes, automatic lease expiry or verified rendering. Worker reservations are not hardware locks. Actual Blender/production-sharing tools are separate.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
